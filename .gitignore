@@ -1,0 +1,33 @@
+# Dependencies and build outputs
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build and dist
+dist/
+build/
+*.log
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Specify Kit
+.specify/*/node_modules/
+.specify/*/dist/
+.specify/*/build/
